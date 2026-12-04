@@ -568,7 +568,9 @@
       "author": "",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-03-04"
+      "postedAt": "2026-03-04",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-04"
     },
     {
       "id": 62,
@@ -577,7 +579,9 @@
       "author": "",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-03-04"
+      "postedAt": "2026-03-04",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-04"
     },
     {
       "id": 63,
@@ -586,7 +590,9 @@
       "author": "",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-03-04"
+      "postedAt": "2026-03-04",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-04"
     },
     {
       "id": 64,
