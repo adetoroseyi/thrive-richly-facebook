@@ -541,7 +541,9 @@
       "author": "",
       "status": "posted",
       "theme": "crimson",
-      "postedAt": "2026-03-03"
+      "postedAt": "2026-03-03",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-05"
     },
     {
       "id": 59,
@@ -550,7 +552,9 @@
       "author": "",
       "status": "posted",
       "theme": "crimson",
-      "postedAt": "2026-03-03"
+      "postedAt": "2026-03-03",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-05"
     },
     {
       "id": 60,
@@ -559,7 +563,9 @@
       "author": "",
       "status": "posted",
       "theme": "crimson",
-      "postedAt": "2026-03-03"
+      "postedAt": "2026-03-03",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-05"
     },
     {
       "id": 61,
