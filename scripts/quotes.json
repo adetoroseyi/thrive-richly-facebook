@@ -487,7 +487,9 @@
       "author": "Albert Einstein",
       "status": "posted",
       "theme": "gold",
-      "postedAt": "2026-03-02"
+      "postedAt": "2026-03-02",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-07"
     },
     {
       "id": 53,
@@ -496,7 +498,9 @@
       "author": "Benjamin Franklin",
       "status": "posted",
       "theme": "gold",
-      "postedAt": "2026-03-02"
+      "postedAt": "2026-03-02",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-07"
     },
     {
       "id": 54,
@@ -505,7 +509,9 @@
       "author": "Warren Buffett",
       "status": "posted",
       "theme": "gold",
-      "postedAt": "2026-03-02"
+      "postedAt": "2026-03-02",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-07"
     },
     {
       "id": 55,
