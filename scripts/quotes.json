@@ -460,7 +460,9 @@
       "author": "",
       "status": "posted",
       "theme": "violet",
-      "postedAt": "2026-03-01"
+      "postedAt": "2026-03-01",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-08"
     },
     {
       "id": 50,
@@ -469,7 +471,9 @@
       "author": "",
       "status": "posted",
       "theme": "violet",
-      "postedAt": "2026-03-01"
+      "postedAt": "2026-03-01",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-08"
     },
     {
       "id": 51,
@@ -478,7 +482,9 @@
       "author": "",
       "status": "posted",
       "theme": "gold",
-      "postedAt": "2026-03-02"
+      "postedAt": "2026-03-02",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-08"
     },
     {
       "id": 52,
