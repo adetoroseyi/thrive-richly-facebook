@@ -433,7 +433,9 @@
       "author": "",
       "status": "posted",
       "theme": "violet",
-      "postedAt": "2026-03-01"
+      "postedAt": "2026-03-01",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-09"
     },
     {
       "id": 47,
@@ -442,7 +444,9 @@
       "author": "",
       "status": "posted",
       "theme": "violet",
-      "postedAt": "2026-03-01"
+      "postedAt": "2026-03-01",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-09"
     },
     {
       "id": 48,
@@ -451,7 +455,9 @@
       "author": "",
       "status": "posted",
       "theme": "violet",
-      "postedAt": "2026-03-01"
+      "postedAt": "2026-03-01",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-09"
     },
     {
       "id": 49,
