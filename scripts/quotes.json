@@ -352,7 +352,9 @@
       "author": "",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-02-27"
+      "postedAt": "2026-02-27",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-12"
     },
     {
       "id": 38,
@@ -361,7 +363,9 @@
       "author": "",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-02-27"
+      "postedAt": "2026-02-27",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-12"
     },
     {
       "id": 39,
@@ -370,7 +374,9 @@
       "author": "",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-02-27"
+      "postedAt": "2026-02-27",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-12"
     },
     {
       "id": 40,
