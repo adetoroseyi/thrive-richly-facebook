@@ -325,7 +325,9 @@
       "author": "Jonathan Swift",
       "status": "posted",
       "theme": "crimson",
-      "postedAt": "2026-02-26"
+      "postedAt": "2026-02-26",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-13"
     },
     {
       "id": 35,
@@ -334,7 +336,9 @@
       "author": "",
       "status": "posted",
       "theme": "crimson",
-      "postedAt": "2026-02-26"
+      "postedAt": "2026-02-26",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-13"
     },
     {
       "id": 36,
@@ -343,7 +347,9 @@
       "author": "Paul Clitheroe",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-02-27"
+      "postedAt": "2026-02-27",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-13"
     },
     {
       "id": 37,
