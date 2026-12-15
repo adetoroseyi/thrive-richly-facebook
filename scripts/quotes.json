@@ -298,7 +298,9 @@
       "author": "Warren Buffett",
       "status": "posted",
       "theme": "crimson",
-      "postedAt": "2026-02-26"
+      "postedAt": "2026-02-26",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-15"
     },
     {
       "id": 32,
@@ -307,7 +309,9 @@
       "author": "Robert Kiyosaki",
       "status": "posted",
       "theme": "crimson",
-      "postedAt": "2026-02-26"
+      "postedAt": "2026-02-26",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-15"
     },
     {
       "id": 33,
@@ -316,7 +320,9 @@
       "author": "Robert Kiyosaki",
       "status": "posted",
       "theme": "crimson",
-      "postedAt": "2026-02-26"
+      "postedAt": "2026-02-26",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-15"
     },
     {
       "id": 34,
