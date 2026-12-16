@@ -271,7 +271,9 @@
       "author": "",
       "status": "posted",
       "theme": "gold",
-      "postedAt": "2026-02-25"
+      "postedAt": "2026-02-25",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-16"
     },
     {
       "id": 29,
@@ -280,7 +282,9 @@
       "author": "",
       "status": "posted",
       "theme": "gold",
-      "postedAt": "2026-02-25"
+      "postedAt": "2026-02-25",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-16"
     },
     {
       "id": 30,
@@ -289,7 +293,9 @@
       "author": "",
       "status": "posted",
       "theme": "gold",
-      "postedAt": "2026-02-25"
+      "postedAt": "2026-02-25",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-16"
     },
     {
       "id": 31,
