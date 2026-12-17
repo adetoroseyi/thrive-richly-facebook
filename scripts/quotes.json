@@ -217,7 +217,9 @@
       "author": "Chris Rock",
       "status": "posted",
       "theme": "violet",
-      "postedAt": "2026-02-24"
+      "postedAt": "2026-02-24",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-17"
     },
     {
       "id": 23,
@@ -226,7 +228,9 @@
       "author": "Naval Ravikant",
       "status": "posted",
       "theme": "violet",
-      "postedAt": "2026-02-24"
+      "postedAt": "2026-02-24",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-17"
     },
     {
       "id": 24,
@@ -235,7 +239,9 @@
       "author": "",
       "status": "posted",
       "theme": "violet",
-      "postedAt": "2026-02-24"
+      "postedAt": "2026-02-24",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-17"
     },
     {
       "id": 25,
