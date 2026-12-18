@@ -190,7 +190,9 @@
       "author": "Francis Bacon",
       "status": "posted",
       "theme": "emerald",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-18"
     },
     {
       "id": 20,
@@ -199,7 +201,9 @@
       "author": "Edmund Burke",
       "status": "posted",
       "theme": "emerald",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-18"
     },
     {
       "id": 21,
@@ -208,7 +212,9 @@
       "author": "",
       "status": "posted",
       "theme": "violet",
-      "postedAt": "2026-02-24"
+      "postedAt": "2026-02-24",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-18"
     },
     {
       "id": 22,
