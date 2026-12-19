@@ -163,7 +163,9 @@
       "author": "Benjamin Franklin",
       "status": "posted",
       "theme": "emerald",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-19"
     },
     {
       "id": 17,
@@ -172,7 +174,9 @@
       "author": "Mark Cuban",
       "status": "posted",
       "theme": "emerald",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-19"
     },
     {
       "id": 18,
@@ -181,7 +185,9 @@
       "author": "Warren Buffett",
       "status": "posted",
       "theme": "emerald",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-19"
     },
     {
       "id": 19,
