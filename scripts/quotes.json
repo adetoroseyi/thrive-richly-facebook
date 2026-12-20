@@ -136,7 +136,9 @@
       "author": "Jim Rohn",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-20"
     },
     {
       "id": 14,
@@ -145,7 +147,9 @@
       "author": "William Feather",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-20"
     },
     {
       "id": 15,
@@ -154,7 +158,9 @@
       "author": "Guy Kawasaki",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-20"
     },
     {
       "id": 16,
