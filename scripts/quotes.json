@@ -109,7 +109,9 @@
       "author": "Naval Ravikant",
       "status": "posted",
       "theme": "crimson",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-21"
     },
     {
       "id": 11,
@@ -118,7 +120,9 @@
       "author": "Epictetus",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-21"
     },
     {
       "id": 12,
@@ -127,7 +131,9 @@
       "author": "Robert Kiyosaki",
       "status": "posted",
       "theme": "electric_blue",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-21"
     },
     {
       "id": 13,
