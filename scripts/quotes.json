@@ -28,7 +28,9 @@
       "author": "Warren Buffett",
       "status": "posted",
       "theme": "gold",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-24"
     },
     {
       "id": 2,
@@ -37,7 +39,9 @@
       "author": "Ayn Rand",
       "status": "posted",
       "theme": "gold",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-24"
     },
     {
       "id": 3,
@@ -46,7 +50,9 @@
       "author": "Jim Rohn",
       "status": "posted",
       "theme": "gold",
-      "postedAt": "2026-02-23"
+      "postedAt": "2026-02-23",
+      "reelStatus": "posted",
+      "reelPostedAt": "2026-12-24"
     },
     {
       "id": 4,
